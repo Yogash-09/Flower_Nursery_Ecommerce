@@ -2,7 +2,7 @@
 
 A full-stack flower nursery storefront prototype for browsing flower saplings, viewing stock, managing a cart, and exploring checkout and order flows. The frontend is a React/Vite single-page application; the backend is an Express API backed by MongoDB, with optional Redis caching for inventory reads.
 
-> **Project status:** This is a demo/prototype, not a production-ready commerce system. Some screens use static sample data or client-side state. Authentication is not connected to a real identity provider, and payments are simulated rather than processed by a payment gateway.
+
 
 ## Features
 
